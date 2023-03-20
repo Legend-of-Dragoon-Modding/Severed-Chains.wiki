@@ -138,3 +138,5 @@ Note, there are probably exceptions to all of these guidelines. Know the code!
 ## Questions
 
 Ask in the Discord if you have any questions or clarifications needed for single renaming incidents; it's faster than a PR requested change!
+
+[Discord](https://discord.gg/legendofdragoon)
