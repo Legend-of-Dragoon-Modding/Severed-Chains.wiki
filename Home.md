@@ -39,7 +39,7 @@ Active main contributors to the project with experience in the codebase, Legend 
 |:toolbox:[Zychronix](https://github.com/Zychronix)|Generalist, Mods|Combat, Items, Mods|Dragoon-Modifier creator |#0666
 |:art:[DooMMetaL](https://github.com/dragoonsouls)|Graphics| PS1 File Formats, Graphics | Tooling for TMDs, DEFFs | #1812
 |:notes:[Illeprih](https://github.com/Illeprih) |Audio|Audio|Audio|#3591
-|:hammer:[Ink](https://github.com/Ink230)|Generalist, Mods|Combat, Menus, Mods|Code reviewer, Eng. Services | #4666
+|:hammer:[Ink](https://github.com/Ink230)|Generalist, Mods|Combat, Menus, Mods|Code reviewer | #4666
 |:video_game:[Latch](https://github.com/LatchGameDev)|Generalist|Input, Devices|Insane PR guy| #3740
 |**Community Coordinator**|
 :circus_tent:[DrewUniverse]()|130+ Chrome Tabs|Community Leadership, Archivist|LoD Docs Maintainer|#0108
