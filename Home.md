@@ -35,8 +35,8 @@ Active main contributors to the project with experience in the codebase, Legend 
 |**Name**|**Thrill Zone**|**Expertise**|**Other**|**Discord**
 |-|-|-|-|-|
 |:star2:[Monoxide](https://github.com/LordMonoxide)|Creator|Knows everything|Halo Gamer|#4818
-|:mag:[theflyingzamboni](https://github.com/theflyingzamboni)|Generalist, Ghidra |Script Engine| LoDModS creator | #9003
-|:toolbox:[Zychronix](https://github.com/Zychronix)|Generalist, Mods|Combat, Items, Mods|Dragoon-Modifier creator |#0666
+|:mag:[theflyingzamboni](https://github.com/theflyingzamboni)|Generalist, Ghidra |Script Engine| LoDModS | #9003
+|:toolbox:[Zychronix](https://github.com/Zychronix)|Generalist, Mods|Combat, Items, Mods|Dragoon-Modifier |#0666
 |:art:[DooMMetaL](https://github.com/dragoonsouls)|Graphics| PS1 File Formats, Graphics | Tooling for TMDs | #1812
 |:notes:[Illeprih](https://github.com/Illeprih) |Audio|Audio|Audio|#3591
 |:hammer:[Ink](https://github.com/Ink230)|Generalist, Mods|Combat, Menus, Mods|Code reviewer | #4666
