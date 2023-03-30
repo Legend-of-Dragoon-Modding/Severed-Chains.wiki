@@ -18,8 +18,6 @@ A broad range of topics, like openGL, MIPS, Java, game design, bug testing and m
 
 We have a lovely community always willing to teach topics or aid in troubleshooting. To begin contributing we suggest hopping into [Discord](https://discord.gg/legendofdragoon) first.
 
-*We will probably reject very large PRs if they were not discussed with the contributor community first.*
-
 ### Modders
 
 Severed Chains features a mod API and has an internal modding SDK. 
