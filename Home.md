@@ -1,3 +1,7 @@
+<p align="center">
+    <img width="200" src="https://user-images.githubusercontent.com/29797557/228746515-07270b3f-7411-44ae-afa6-4334500dc2db.png" alt="SC Logo">
+</p>
+
 The wiki is a resource mainly for contributors, modders, and curious individuals. Everyone is welcome to contribute.
 
 We recommend the Legend of Dragoon [Community Site](https://legendofdragoon.org/) or [Discord](https://discord.gg/legendofdragoon) for other resources.
