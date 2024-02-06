@@ -34,15 +34,16 @@ Hop into the [Discord](https://discord.gg/legendofdragoon) to find other project
 
 Active main contributors to the project with experience in the codebase, Legend of Dragoon, and are knowledgeable in most related technical topics.
 
-|**Name**|**Thrill Zone**|**Expertise**|**Other**|**Discord**
-|-|-|-|-|-|
-|:star2:[Monoxide](https://github.com/LordMonoxide)|Creator|Knows everything|Halo Gamer|#4818
-|:mag:[theflyingzamboni](https://github.com/theflyingzamboni)|Generalist, Ghidra |Script Engine| LoDModS | #9003
-|:toolbox:[Zychronix](https://github.com/Zychronix)|Generalist, Mods|Combat, Items, Mods|Dragoon-Modifier |#0666
-|:art:[DooMMetaL](https://github.com/dragoonsouls)|Graphics| PS1 File Formats, Graphics | Tooling for TMDs | #1812
-|:notes:[Illeprih](https://github.com/Illeprih) |Audio|Audio|Dragoon-Modifier|#3591
-|:hammer:[Ink](https://github.com/Ink230)|Generalist, Mods|Combat, Menus, Mods|Code reviewer | #4666
-|:video_game:[Latch](https://github.com/LatchGameDev)|Generalist|Input, Devices|Insane PR guy| #3740
+|**Name**|**Thrill Zone**|**Expertise**|**Other**|
+|-|-|-|-|
+|:star2:[Monoxide](https://github.com/LordMonoxide)|Creator|Knows everything|Halo Gamer
+|:mag:[theflyingzamboni](https://github.com/theflyingzamboni)|Generalist, Ghidra |OpenGL, Scripts| LoDModS, Upscale 
+|:toolbox:[Zychronix](https://github.com/Zychronix)|Generalist, Mods|Combat, Items, Mods|DraMod, Upscale 
+|:art:[DooMMetaL](https://github.com/dragoonsouls)|Graphics| PS1 File Formats, Graphics | Tooling for TMDs 
+|:notes:[Illeprih](https://github.com/Illeprih) |Audio|Audio|Dragoon-Modifier
+|:hammer:[Ink](https://github.com/Ink230)|Generalist, Mods|Combat, Menus, Mods|Irongoon, Rubber Duck 
+|:video_game:[Latch](https://github.com/LatchGameDev)|Generalist|Input, Devices|Insane PR guy
+|:page_with_curl:[Icarus](https://github.com/avionanx)|Scripts|Patching Assembly Scripts|C++ Enthusiast 
 |**Community Coordinator**|
 :circus_tent:[DrewUniverse]()|130+ Chrome Tabs|Community Leadership, Archivist|LoD Docs Maintainer|#0108
 
