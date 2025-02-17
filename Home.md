@@ -38,12 +38,13 @@ Active main contributors to the project with experience in the codebase, Legend 
 |-|-|-|-|
 |:star2:[Monoxide](https://github.com/LordMonoxide)|Creator|Knows everything|Halo Gamer
 |:mag:[theflyingzamboni](https://github.com/theflyingzamboni)|Generalist, Ghidra |OpenGL, Scripts| LoDModS, Upscale 
-|:toolbox:[Zychronix](https://github.com/Zychronix)|Generalist, Mods|Combat, Items, Mods|DraMod, Upscale 
-|:art:[DooMMetaL](https://github.com/dragoonsouls)|Graphics| PS1 File Formats, Graphics | Tooling for TMDs 
-|:notes:[Illeprih](https://github.com/Illeprih) |Audio|Audio|Dragoon-Modifier
-|:hammer:[Ink](https://github.com/Ink230)|Generalist, Mods|Combat, Menus, Mods|Irongoon, Rubber Duck 
+|:toolbox:[Zychronix](https://github.com/Zychronix)|Generalist, Mods|Combat, Items, Mods|DraMod, Upscale
+|:art:[DooMMetaL](https://github.com/dragoonsouls)|Graphics| PS1 File Formats, Graphics | Tooling for TMDs
+|:page_with_curl:[Icarus](https://github.com/avionanx)|Scripts|Patching Scripts|
+|:pencil:[Warblgarbl](https://github.com/warblgarbl)|Scripts|Patching Scripts|
+|:hammer:[Ink](https://github.com/Ink230)|Generalist, Mods|Combat, Menus, Mods|Irongoon 
 |:video_game:[Latch](https://github.com/LatchGameDev)|Generalist|Input, Devices|Insane PR guy
-|:page_with_curl:[Icarus](https://github.com/avionanx)|Scripts|Patching Assembly Scripts|C++ Enthusiast 
+ 
 |**Community Coordinator**|
 :circus_tent:[DrewUniverse]()|130+ Chrome Tabs|Community Leadership, Archivist|LoD Docs Maintainer|#0108
 
