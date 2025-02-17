@@ -44,9 +44,8 @@ Active main contributors to the project with experience in the codebase, Legend 
 |:pencil:[Warblgarbl](https://github.com/warblgarbl)|Scripts|Patching Scripts|
 |:hammer:[Ink](https://github.com/Ink230)|Generalist, Mods|Combat, Menus, Mods|Irongoon 
 |:video_game:[Latch](https://github.com/LatchGameDev)|Generalist|Input, Devices|Insane PR guy
- 
 |**Community Coordinator**|
-:circus_tent:[DrewUniverse]()|130+ Chrome Tabs|Community Leadership, Archivist|LoD Docs Maintainer|#0108
+|:circus_tent:DrewUniverse|130+ Chrome Tabs|Community Leadership, Archivist|LoD Docs Maintainer|#0108
 
 ## External Resources
 
